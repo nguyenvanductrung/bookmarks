@@ -1,0 +1,42 @@
+# Tạo file .gitignore
+@'
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+
+# Production
+build/
+dist/
+
+# Misc
+.DS_Store
+*.pem
+*.log
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Move
+target/
+*.mv
+
+# Prompt files
+prompt_*.md
+
+# Git LFS (if used)
+*.psd
+*.zip
+*.exe
+'@ | Out-File .gitignore -Encoding UTF8
+
+Write-Host "✅ Đã tạo .gitignore"
